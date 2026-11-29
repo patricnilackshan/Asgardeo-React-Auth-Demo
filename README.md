@@ -40,8 +40,8 @@ A personal reference project for adding user authentication to a React SPA with 
 
 ### Installation & Run
 ```bash
-git clone https://github.com/patricnilackshan/asgardeo-react-auth-demo.git
-cd asgardeo-react-auth-demo
+git clone https://github.com/patricnilackshan/Asgardeo-React-Auth-Demo.git
+cd Asgardeo-React-Auth-Demo
 npm install
 # edit src/config/asgardeoConfig.jsx (see Configuration)
 npm run dev
@@ -73,7 +73,7 @@ export const asgardeoConfig = {
 ## Project Structure
 
 ```
-asgardeo-react-auth-demo/
+Asgardeo-React-Auth-Demo/
 ├── src/
 │   ├── App.jsx                  # AuthProvider wrapper and sign-in/sign-out UI
 │   ├── main.jsx                 # React entry point
